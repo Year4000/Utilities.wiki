@@ -111,11 +111,42 @@ public interface ProxyObject {
     void displayLastName();
 }
 ```
+
 ---
 ### Bridge Annotation
+The bridge annotation allows to bridge the return types of the method.
+Even though the bridge accepts any `Class<?>` for the value the class must be an interface with `@Proxied` annotation.
+This allows you to chain proxy interfaces together with out dealing with only `Object`.
+Read more about the [@Bridge](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Bridge.java).
+
+```java
+@Proxied("path.to.other.object")
+public interface ProxyOtherObject {
+    Object $this();
+}
+
+@Proxied("path.to.object")
+public interface ProxyObject {
+    // Will bridge the return type to the proxy
+    @Bridge(ProxyOtherObject.class)
+    @Invoke(signature = "()Lpath/to/other/object;", index = 0)
+    ProxyOtherObject otherObject();
+}
+```
 
 ---
 ### Implements Annotation
+The implements annotation is a power tool to allow the proxied instances to implement other runtime interfaces.
+This allows for the proxies to be [DuckTyped](https://en.wikipedia.org/wiki/Duck_typing) to other types.
+While the Implements accepts the array of `@Proxied` interfaces in this context it used to tell the Proxied class to implement the other interfaces.
+Read more about the [@Implements](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Implements.java).
+
+@Proxied("path.to.object")
+@Implements({@Proxied("path.to.interface"), @Proxied("path.to.other.interface")})
+public interface ProxyObject {
+    Object $this();
+}
+```
 
 ---
 ### Static Annotation
