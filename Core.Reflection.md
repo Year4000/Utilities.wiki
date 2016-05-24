@@ -5,6 +5,21 @@ Take a look at the unit tests to see how the system works.
 - [Reflection](../blob/master/core/src/test/java/net/year4000/utilities/reflection/ReflectionTest.java)
 - [Reflections](../blob/master/core/src/test/java/net/year4000/utilities/reflection/ReflectionsTest.java)
 
+**Java Signatures**
+Below are signature types for Java types.
+For a method the you use `([Ljava/lang/String;)V` represents a method with an argument of String[] and returns `void`.
+
+- `V` void
+- `J` long
+- `I` int
+- `B` byte
+- `Z` boolean
+- `D` double
+- `S` short
+- `F` float
+- `C` char
+- `[` array
+- `L;` object
 ---
 ### Proxy Interface
 The proxy interface lets us access an object's instance at runtime.
@@ -45,11 +60,11 @@ Read more about the [@Getter](../blob/master/core/src/main/java/net/year4000/uti
 ```java
 @Proxied("path.to.object")
 public interface ProxyObject {
-    // Will access the field of name
+    // Will access the field of `name`
     @Getter("name")
     String firstName();
 
-    // Will access index of the field by the signature
+    // Will access the index of the fields by the signature
     @Getter(signature = "Ljava/lang/String;", index = 0)
     String lastName();
 }
@@ -65,11 +80,11 @@ Read more about the [@Setter](../blob/master/core/src/main/java/net/year4000/uti
 ```java
 @Proxied("path.to.object")
 public interface ProxyObject {
-    // Will mutate the field of name
+    // Will mutate the field of `name`
     @Setter("name")
     void firstName(String name);
 
-    // Will mutate index of the field by the signature
+    // Will mutate the index of the fields by the signature
     @Setter(signature = "Ljava/lang/String;", index = 0)
     void lastName(String name);
 }
@@ -77,7 +92,23 @@ public interface ProxyObject {
 
 ---
 ### Invoke Annotation
+The invoke annotation tells the proxy to invoke a method.
+It will ignore the visibility modifier of the method.
+When the method matches the name of the method you do not need to provide a value.
+Read more about the [@Invoke](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Invoke.java).
 
+```java
+@Proxied("path.to.object")
+public interface ProxyObject {
+    // Will invoke the method of `name`
+    @Invoke("display")
+    void displayFirstName();
+
+    // Will invoke the method by the signature
+    @Invoke(signature = "()V", index = 0)
+    void displayLastName();
+}
+```
 ---
 ### Bridge Annotation
 
