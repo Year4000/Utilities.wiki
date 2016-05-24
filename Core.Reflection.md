@@ -155,3 +155,53 @@ public interface ProxyObject {
 ### Static Annotation
 This is just for reading and has no effect.
 It just states that the `@Setter`, `@Getter`, `@Invoke` are on a static method or field.
+
+
+---
+### Reflections Utility
+There are times where you want to simply use standard reflection with out the need of the proxy system.
+The `Reflections` utility class is the answer to this question.
+
+#### Get a Method
+```java
+Class<?> clazz = ...;
+Value<Method> method = Reflections.method(clazz, "toString");
+```
+
+#### Invoke a Method
+```java
+Method method = ...;
+Object instance = ...;
+Value<Object> returnType = Reflections.invoke(instance, method);
+```
+
+#### Get a Field
+```java
+Class<?> clazz = ...;
+Value<Field> field = Reflections.field(class, "fieldName");
+```
+
+#### Set a Field's Value
+```java
+Object instance = ...;
+Field field = ...;
+Reflections.setter(instance, field, "Hello World");
+```
+
+#### Get a Field's Value
+```java
+Object instance = ...;
+Field field = ...;
+Value<T> value = Reflections.getter(instance, field);
+```
+
+#### Create an Instance
+```java
+Class<?> clazz = ...;
+Value<T> value = Reflections.instance(clazz);
+```
+
+#### Get a Class
+```java
+Value<Class<?>> clazz = Reflections.clazz("path.to.Class");
+```
