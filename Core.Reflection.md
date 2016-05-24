@@ -20,6 +20,8 @@ For a method the you use `([Ljava/lang/String;)V` represents a method with an ar
 - `C` char
 - `[` array
 - `L;` object
+- `()` method
+
 ---
 ### Proxy Interface
 The proxy interface lets us access an object's instance at runtime.
