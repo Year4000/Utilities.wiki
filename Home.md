@@ -13,6 +13,8 @@ At its core it contains a basic set of tools. But the core is split up into modu
 The modules are designed to break up parts that only some projects need and others don't.
 
 - [Core](https://github.com/Year4000/Utilities/wiki/Core) - `A set of generic utility classes and functional interfaces`
+  - [Reflection](https://github.com/Year4000/Utilities/wiki/Core.Reflection) - `A powerfull reflection framework`
+
 - [Locale](https://github.com/Year4000/Utilities/wiki/Core.Locale) - `A system to load locales based on properties files`
 - [Redis](https://github.com/Year4000/Utilities/wiki/Core.Redis) - `Set of utility classes to help with programing with redis`
 - [Scheduler](https://github.com/Year4000/Utilities/wiki/Core.Scheduler) - `A very basic scheduler system`
