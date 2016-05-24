@@ -13,6 +13,7 @@ Packets packets = Sponge.getServiceManager()
 ```
 
 
+---
 ### Sending a Packet
 Sending a packet is very simple, You only need to know the packet type (found on [wiki.vg](http://wiki.vg/Protocol)).
 Our Packet class is a surrogate for the real packet class.
@@ -37,7 +38,7 @@ packets.sendPacket(player, new Packet(PacketTypes.PLAY_CLIENT_KEEP_ALIVE)
     .inject());
 ```
 
-
+---
 ### Intercepting a packet
 Packets are registered using a [PacketListener](https://github.com/Year4000/Utilities/blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/PacketListener.java) that is a functional interface.
 The `PacketListener` extends a `BiFunction<Player, Packet, Boolean>`.
