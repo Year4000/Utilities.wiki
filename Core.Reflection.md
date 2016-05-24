@@ -1,4 +1,4 @@
-Our reflection system uses the proxy pattern plus the enhancements in Java 8 to create a fast reflection system.
+Our reflection system uses the [proxy pattern](https://en.wikipedia.org/wiki/Proxy_pattern) plus the enhancements in Java 8 to create a fast reflection system.
 
 Take a look at the unit tests to see how the system works.
 - [SignatureLookup](../blob/master/core/src/test/java/net/year4000/utilities/reflection/AbstractSignatureLookupTest.java)
