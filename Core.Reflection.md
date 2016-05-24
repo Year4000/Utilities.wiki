@@ -40,7 +40,7 @@ If the instance is known at compile time you may substitute the return type.
 
 This snippet shows how set up a very basic Proxy interface and standard practices
 ```java
-@Proxied("path.to.object")
+@Proxied("path.to.Object")
 public interface ProxyObject {
     // standard practice - allow creating proxies of the instance
     static ProxyObject of(Object instance) {
@@ -60,7 +60,7 @@ When the method matches the name of the field you do not need to provide a value
 Read more about the [@Getter](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Getter.java).
 
 ```java
-@Proxied("path.to.object")
+@Proxied("path.to.Object")
 public interface ProxyObject {
     // Will access the field of `name`
     @Getter("name")
@@ -80,7 +80,7 @@ When the method matches the name of the field you do not need to provide a value
 Read more about the [@Setter](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Setter.java).
 
 ```java
-@Proxied("path.to.object")
+@Proxied("path.to.Object")
 public interface ProxyObject {
     // Will mutate the field of `name`
     @Setter("name")
@@ -100,7 +100,7 @@ When the method matches the name of the method you do not need to provide a valu
 Read more about the [@Invoke](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Invoke.java).
 
 ```java
-@Proxied("path.to.object")
+@Proxied("path.to.Object")
 public interface ProxyObject {
     // Will invoke the method of `name`
     @Invoke("display")
@@ -120,16 +120,16 @@ This allows you to chain proxy interfaces together with out dealing with only `O
 Read more about the [@Bridge](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Bridge.java).
 
 ```java
-@Proxied("path.to.other.object")
+@Proxied("path.to.other.Object")
 public interface ProxyOtherObject {
     Object $this();
 }
 
-@Proxied("path.to.object")
+@Proxied("path.to.Object")
 public interface ProxyObject {
     // Will bridge the return type to the proxy
     @Bridge(ProxyOtherObject.class)
-    @Invoke(signature = "()Lpath/to/other/object;", index = 0)
+    @Invoke(signature = "()Lpath/to/other/Object;", index = 0)
     ProxyOtherObject otherObject();
 }
 ```
