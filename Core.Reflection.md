@@ -15,6 +15,12 @@ It will grab the underlying instance that the proxy is proxing.
 We use the return type `Object` for instances that are not known at compile time.
 If the instance is known at compile time you may substitute the return type.
 
+**Standard Practices**
+- Proxy objects should include a static method that will create the proxy instance.
+- Proxy objects should include `Object $this()`
+- Setters and Getter should avoid `set` and `get` prefix as visibility views are ignored
+- Use default methods to provide additional functionality
+
 This snippet shows how set up a very basic Proxy interface and standard practices
 ```java
 @Proxied("path.to.object")
