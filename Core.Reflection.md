@@ -5,6 +5,7 @@ Take a look at the unit tests to see how the system works.
 - [Reflection](../blob/master/core/src/test/java/net/year4000/utilities/reflection/ReflectionTest.java)
 - [Reflections](../blob/master/core/src/test/java/net/year4000/utilities/reflection/ReflectionsTest.java)
 
+---
 ### Proxy Interface
 The proxy interface lets us access an object's instance at runtime.
 This is allows us to create code for a system that we know is available at runtime but not possible to have at compile time.
@@ -27,3 +28,57 @@ public interface ProxyObject {
     Object $this();
 }
 ```
+
+---
+### Getter Annotation
+The getter annotation tells the proxy to retrieve a field.
+It will ignore the visibility modifier of the field.
+When the method matches the name of the field you do not need to provide a value.
+Read more about the [@Getter](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Getter.java).
+
+```java
+@Proxied("path.to.object")
+public interface ProxyObject {
+    // Will access the field of name
+    @Getter("name")
+    String firstName();
+
+    // Will access index of the field by the signature
+    @Getter(signature = "Ljava/lang/String;", index = 0)
+    String lastName();
+}
+```
+
+---
+### Setter Annotation
+The setter annotation tells the proxy to mutate a field.
+It will ignore the visibility modifier of the field.
+When the method matches the name of the field you do not need to provide a value.
+Read more about the [@Setter](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Setter.java).
+
+```java
+@Proxied("path.to.object")
+public interface ProxyObject {
+    // Will mutate the field of name
+    @Setter("name")
+    void firstName(String name);
+
+    // Will mutate index of the field by the signature
+    @Setter(signature = "Ljava/lang/String;", index = 0)
+    void lastName(String name);
+}
+```
+
+---
+### Invoke Annotation
+
+---
+### Bridge Annotation
+
+---
+### Implements Annotation
+
+---
+### Static Annotation
+This is just for reading and has no effect.
+It just states that the `@Setter`, `@Getter`, `@Invoke` are on a static method or field.
