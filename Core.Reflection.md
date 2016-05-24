@@ -1,9 +1,9 @@
 Our reflection system uses the proxy pattern plus the enhancements in Java 8 to create a fast reflection system.
 
 Take a look at the unit tests to see how the system works.
-- [SignatureLookup](https://github.com/Year4000/Utilities/blob/master/core/src/test/java/net/year4000/utilities/reflection/AbstractSignatureLookupTest.java)
-- [Reflection](https://github.com/Year4000/Utilities/blob/master/core/src/test/java/net/year4000/utilities/reflection/ReflectionTest.java)
-- [Reflections](https://github.com/Year4000/Utilities/blob/master/core/src/test/java/net/year4000/utilities/reflection/ReflectionsTest.java)
+- [SignatureLookup](../blob/master/core/src/test/java/net/year4000/utilities/reflection/AbstractSignatureLookupTest.java)
+- [Reflection](../blob/master/core/src/test/java/net/year4000/utilities/reflection/ReflectionTest.java)
+- [Reflections](../blob/master/core/src/test/java/net/year4000/utilities/reflection/ReflectionsTest.java)
 
 ### Proxy Interface
 The proxy interface lets us access an object's instance at runtime.
