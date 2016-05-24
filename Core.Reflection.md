@@ -145,7 +145,9 @@ Read more about the [@Implements](../blob/master/core/src/main/java/net/year4000
 @Proxied("path.to.object")
 @Implements({@Proxied("path.to.interface"), @Proxied("path.to.other.interface")})
 public interface ProxyObject {
-    Object $this();
+    static ProxyObject of(Object instance) {
+        return Gateways.proxy(ProxyObject.class, instance);
+    }
 }
 ```
 
