@@ -18,7 +18,7 @@ Packets packets = Sponge.getServiceManager()
 Sending a packet is very simple, You only need to know the packet type (found on [wiki.vg](http://wiki.vg/Protocol)).
 Our Packet class is a surrogate for the real packet class.
 You will need to know the order of the fields to call the `injector()` builder.
-More info can be found on the [Packets](https://github.com/Year4000/Utilities/blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/Packets.java) and [PacketTypes](https://github.com/Year4000/Utilities/blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/PacketTypes.java).
+More info can be found on the [Packets](../blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/Packets.java) and [PacketTypes](../blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/PacketTypes.java).
 
 **Note** - Most packets follow the schema on wiki.vg but not allways.
 
@@ -40,10 +40,10 @@ packets.sendPacket(player, new Packet(PacketTypes.PLAY_CLIENT_KEEP_ALIVE)
 
 ---
 ### Intercepting a packet
-Packets are registered using a [PacketListener](https://github.com/Year4000/Utilities/blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/PacketListener.java) that is a functional interface.
+Packets are registered using a [PacketListener](../blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/PacketListener.java) that is a functional interface.
 The `PacketListener` extends a `BiFunction<Player, Packet, Boolean>`.
 
-Packets can be ignored or canceled based on the return `boolean`. 
+Packets can be ignored or canceled based on the return `boolean`.
 ```java
 PacketListener.CANCEL; // true
 PacketListener.IGNORE; // false
