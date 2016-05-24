@@ -26,7 +26,9 @@ The location will be in the center of the location, so if there will be *8* line
 ```java
 Player player = ...;
 Location<World> location = ...;
-Hologram staticHologram = holograms.add(player, location, Text.of("First line"), Text.of("Second line"));
+Text lineOne = Text.of("First line");
+Text lineTwo = Text.of("Second line");
+Hologram staticHologram = holograms.add(player, location, lineOne, lineTwo);
 
 try {
     File file = new File("location/to/image");
