@@ -141,6 +141,7 @@ This allows for the proxies to be [DuckTyped](https://en.wikipedia.org/wiki/Duck
 While the Implements accepts the array of `@Proxied` interfaces in this context it used to tell the Proxied class to implement the other interfaces.
 Read more about the [@Implements](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Implements.java).
 
+```java
 @Proxied("path.to.object")
 @Implements({@Proxied("path.to.interface"), @Proxied("path.to.other.interface")})
 public interface ProxyObject {
