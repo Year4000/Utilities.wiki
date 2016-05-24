@@ -28,12 +28,16 @@ Player player = ...;
 Location<World> location = ...;
 Text lineOne = Text.of("First line");
 Text lineTwo = Text.of("Second line");
-Hologram sHologram = holograms.add(player, location, lineOne, lineTwo);
+// Text hologram
+{
+    Hologram hologram = holograms.add(player, location, lineOne, lineTwo);
+}
 
+// Picture hologram
 try {
     File file = new File("location/to/image");
     ImageInputStream stream = ImageIO.createImageInputStream(file)
-    Hologram aHologram = holograms.add(player, location, stream);
+    Hologram hologram = holograms.add(player, location, stream);
 } catch (IOException error) {
     // Image failed to load
 }
