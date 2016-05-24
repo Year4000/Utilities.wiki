@@ -17,10 +17,9 @@ Packets packets = Sponge.getServiceManager()
 Sending a packet is very simple, You only need to know the packet type (found on [wiki.vg](http://wiki.vg/Protocol)).
 Our Packet class is a surrogate for the real packet class.
 You will need to know the order of the fields to call the `injector()` builder.
+More info can be found on the [Packets](https://github.com/Year4000/Utilities/blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/Packets.java) and [PacketTypes](https://github.com/Year4000/Utilities/blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/PacketTypes.java).
 
 **Note** - Most packets follow the schema on wiki.vg but not allways.
-
-More info can be found on the [Packets](https://github.com/Year4000/Utilities/blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/Packets.java) and [PacketTypes](https://github.com/Year4000/Utilities/blob/master/sponge/src/main/java/net/year4000/utilities/sponge/protocol/PacketTypes.java).
 
 The following snippet will send a keep alive packet to the client.
 ```java
