@@ -29,10 +29,3 @@ This allows for other developers to extend the system with out recreating everyt
 - [Protocol](https://github.com/Year4000/Utilities/wiki/Sponge.Protocol) - `A tool to handle packets of the minecraft server`
 - [Holograms](https://github.com/Year4000/Utilities/wiki/Sponge.Holograms) - `A tool to handle the managment of holograms`
 
-
-
-## License
-
-Copyright &copy; 2016 Year4000 [www.year4000.net][year4000]
-
-[year4000]: https://www.year4000.net/
