@@ -7,7 +7,7 @@ Take a look at the unit tests to see how the system works.
 
 **Java Signatures**
 Below are signature types for Java types.
-For a method the you use `([Ljava/lang/String;)V` represents a method with an argument of String[] and returns `void`.
+For a method you use `([Ljava/lang/String;)V` represents a method with an argument of String[] and returns `void`.
 
 - `V` void
 - `J` long
@@ -38,7 +38,7 @@ If the instance is known at compile time you may substitute the return type.
 - Setters and Getter should avoid `set` and `get` prefix as visibility views are ignored
 - Use default methods to provide additional functionality
 
-This snippet shows how set up a very basic Proxy interface and standard practices
+This snippet shows how to set up a very basic Proxy interface and standard practices
 ```java
 @Proxied("path.to.Object")
 public interface ProxyObject {
@@ -116,7 +116,7 @@ public interface ProxyObject {
 ### Bridge Annotation
 The bridge annotation allows to bridge the return types of the method.
 Even though the bridge accepts any `Class<?>` for the value the class must be an interface with `@Proxied` annotation.
-This allows you to chain proxy interfaces together with out dealing with only `Object`.
+This allows you to chain proxy interfaces together without dealing with only `Object`.
 Read more about the [@Bridge](../blob/master/core/src/main/java/net/year4000/utilities/reflection/annotations/Bridge.java).
 
 ```java
@@ -159,7 +159,7 @@ It just states that the `@Setter`, `@Getter`, `@Invoke` are on a static method o
 
 ---
 ### Reflections Utility
-There are times where you want to simply use standard reflection with out the need of the proxy system.
+There are times where you want to simply use standard reflection without the need of the proxy system.
 The `Reflections` utility class is the answer to this question.
 The following system uses the Value system, to encapsulate the exceptions from the method.
 When there was an error the value will be empty.
