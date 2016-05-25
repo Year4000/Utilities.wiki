@@ -143,7 +143,10 @@ Read more about the [@Implements](../blob/master/core/src/main/java/net/year4000
 
 ```java
 @Proxied("path.to.object")
-@Implements({@Proxied("path.to.interface"), @Proxied("path.to.other.interface")})
+@Implements({
+    @Proxied("path.to.interface"),
+    @Proxied("path.to.other.interface")
+})
 public interface ProxyObject {
     static ProxyObject of(Object instance) {
         return Gateways.proxy(ProxyObject.class, instance);
