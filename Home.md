@@ -1,8 +1,9 @@
 # Utilities [![Build Status](https://travis-ci.org/Year4000/Utilities.svg)](https://travis-ci.org/Year4000/Utilities)
 
-[IRC](https://webchat.esper.net/?channels=year4000): #year4000 on irc.esper.net
-[Docs](https://year4000.github.io/Utilities): year4000.github.io/Utilities
-[Wiki](https://github.com/Year4000/Utilities/wiki): github.com/Year4000/Utilities/wiki
+### Links
+- [IRC](https://webchat.esper.net/?channels=year4000): #year4000 on irc.esper.net
+- [Docs](https://year4000.github.io/Utilities): year4000.github.io/Utilities
+- [Wiki](https://github.com/Year4000/Utilities/wiki): github.com/Year4000/Utilities/wiki
 
 ## About
 
