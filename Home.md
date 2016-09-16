@@ -15,13 +15,13 @@ This project is designed to be able to aid in the creation of any project not ju
 At its core it contains a basic set of tools. But the core is split up into modules.
 The modules are designed to break up parts that only some projects need and others don't.
 
-- [Core](Core) - `A set of generic utility classes and functional interfaces`
-  - [Reflection](Core.Reflection) - `A powerfull reflection framework`
-  - [Value](Core.Value) - `A more powerfull Optional`
-  - [HttpFetcher](Core.HttpFetcher) - `Fetch remote http connections`
-- [Locale](Core.Locale) - `A system to load locales based on properties files`
-- [Redis](Core.Redis) - `Set of utility classes to help with programing with redis`
-- [Scheduler](Core.Scheduler) - `A very basic scheduler system`
+- [Core](https://github.com/Year4000/Utilities/wiki/Core) - `A set of generic utility classes and functional interfaces`
+  - [Reflection](https://github.com/Year4000/Utilities/wiki/Core.Reflection) - `A powerfull reflection framework`
+  - [Value](https://github.com/Year4000/Utilities/wiki/Core.Value) - `A more powerfull Optional`
+  - [HttpFetcher](https://github.com/Year4000/Utilities/wiki/Core.HttpFetcher) - `Fetch remote http connections`
+- [Locale](https://github.com/Year4000/Utilities/wiki/Core.Locale) - `A system to load locales based on properties files`
+- [Redis](https://github.com/Year4000/Utilities/wiki/Core.Redis) - `Set of utility classes to help with programing with redis`
+- [Scheduler](https://github.com/Year4000/Utilities/wiki/Core.Scheduler) - `A very basic scheduler system`
 
 ## Sponge
 
@@ -29,5 +29,5 @@ Provides a basic set of tools for sponge. Parts of the system are designed to le
 Each sub system uses a `interface` for the interaction and a `manager` for the brains.
 This allows for other developers to extend the system with out recreating everything from scratch.
 
-- [Protocol](Sponge.Protocol) - `A tool to handle packets of the minecraft server`
-- [Holograms](Sponge.Holograms) - `A tool to handle the managment of holograms`
+- [Protocol](https://github.com/Year4000/Utilities/wiki/Sponge.Protocol) - `A tool to handle packets of the minecraft server`
+- [Holograms](https://github.com/Year4000/Utilities/wiki/Sponge.Holograms) - `A tool to handle the managment of holograms`
