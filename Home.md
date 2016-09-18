@@ -1,4 +1,4 @@
-# Utilities [![Build Status](https://travis-ci.org/Year4000/Utilities.svg)](https://travis-ci.org/Year4000/Utilities)
+# Utilities [![Build Status](https://travis-ci.org/Year4000/Utilities.svg)](https://travis-ci.org/Year4000/Utilities) [![JitPack](https://jitpack.io/v/net.year4000/utilities.svg)](https://jitpack.io/#net.year4000/utilities)
 
 ### Links
 - [IRC](https://webchat.esper.net/?channels=year4000): #year4000 on irc.esper.net
@@ -31,3 +31,12 @@ This allows for other developers to extend the system with out recreating everyt
 
 - [Protocol](https://github.com/Year4000/Utilities/wiki/Sponge.Protocol) - `A tool to handle packets of the minecraft server`
 - [Holograms](https://github.com/Year4000/Utilities/wiki/Sponge.Holograms) - `A tool to handle the managment of holograms`
+
+
+## Using
+
+We use JitPack for the Maven repository hosting.
+
+- **Repository**: [https://jitpack.io](https://jitpack.io/#net.year4000/utilities)
+- **Core**: net.year4000.utilities:core:master-SNAPSHOT
+- **Sponge**: net.year4000.utilities:sponge:master-SNAPSHOT
